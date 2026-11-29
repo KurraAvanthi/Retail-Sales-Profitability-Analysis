@@ -123,4 +123,4 @@ Sample Superstore retail dataset.
 
 This project demonstrates the practical application of Power BI in transforming retail data into actionable business insights and supporting informed business decisions.
 
-Developed as part of my Data Analytics portfolio.
+Developed as part of my Business Analytics portfolio.
